@@ -1,0 +1,10 @@
+tkinter
+os
+ctypes
+secrets
+string
+datetime
+cryptography
+base64
+argon2-cffi
+sqlite3
