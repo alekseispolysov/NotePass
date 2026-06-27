@@ -1,5 +1,5 @@
 # NotePass
-
+![NotePass Intro Image](Dashboard.png)
 
 ## Description
 
@@ -24,4 +24,11 @@ When you finished with instalation run main.py or Application.py
 
 More advanced features of the password manager include:
 Generating strong passwords, changing user password, authentication system with multiple users.
+
+![NotePass Image](First.png)
+
+![NotePass update note Image](Update%20note.png)
+
+![NotePass create password Image](Create%20password.png)
+
 
